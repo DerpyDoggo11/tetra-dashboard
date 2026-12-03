@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tetra DRL — live</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <header>
+    <h1>Tetra&nbsp;DRL <span class="dot" id="live"></span></h1>
+    <div class="stats" id="stats">loading…</div>
+  </header>
+
+  <section class="card">
+    <h2>Latest rollout</h2>
+    <video id="video" autoplay loop muted playsinline></video>
+    <div class="thumbs" id="thumbs"></div>
+  </section>
+
+  <section class="card">
+    <h2>Machine <span class="sub" id="host"></span></h2>
+    <div class="machine" id="machine">—</div>
+  </section>
+
+  <section class="card">
+    <h2>Episode reward</h2>
+    <div class="chart"><canvas id="rewardChart"></canvas></div>
+  </section>
+
+  <section class="card">
+    <h2>Distance closed toward target (m)</h2>
+    <div class="chart"><canvas id="progressChart"></canvas></div>
+  </section>
+
+  <footer id="updated">—</footer>
+  <script src="app.js"></script>
+</body>
+</html>
